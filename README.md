@@ -78,6 +78,7 @@
 | Repo Name                                       | Abbr. in paper   |
 |-------------------------------------------------|------------------|
 | klein9692/raw-3b                                | Standard [3B]    |
+| multi-hash-former/hash-3b-h3b10k                | MHF(H3B10K) [3B] |
 | klein9692/hf_qwen3_3b-model_16384_4_0_64_twe_32 | MHF(H4B16K) [3B] |
 
 
